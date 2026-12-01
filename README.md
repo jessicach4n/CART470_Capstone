@@ -1,6 +1,6 @@
 # CART 470 - Capstone
 Journal entries and documentation for the CART 470 Capstone class.
-I will be documenting the process for creating the Distributed Listening Web App, a web application that distributes audio to multiple users in real-time to form an orchestra. 
+I will be documenting the process for creating the Distributed Listening Web App, a web application that distributes audio to multiple users in real time to form an orchestra. 
 
 ## Living Learning Contract
 [Read the contract here](./files/Living_learning_contract.pdf)
@@ -15,3 +15,4 @@ I will be documenting the process for creating the Distributed Listening Web App
 - Week 8 - [Post Midterm](https://github.com/jessicach4n/CART470_Capstone/tree/entry-wk-8)
 - Week 9 - [Progress](https://github.com/jessicach4n/CART470_Capstone/tree/entry-wk-9)
 - Week 10 - [Moving Forward](https://github.com/jessicach4n/CART470_Capstone/tree/entry-wk-10)
+- Week 11 - [Contributions to Gabriel's Project](https://github.com/jessicach4n/CART470_Capstone/tree/entry-wk-11)
