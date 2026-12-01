@@ -1,49 +1,22 @@
-# Week 10 - Moving Forward
+# Week 11 - Contributions to Garbriel's Project
 
 ## Meeting with Gabriel
-Gabriel surprised us by meeting with us in person. We had a productive meeting during which we clarified our plans for the following week and discussed whether he wanted our help continuing development of his version of the project.
+We met Gabriel at his office and were able to watch him test the Electron app on his personal computer in order to gather his feedback. This allowed us to discuss with him what we implemented and how the app worked. He was happy with the progress and was able to provide with some feedback that we implemented later in the week.
 
-We discussed several issues he has noticed while using the application and wishes to improve:
-- During testing, he wants to avoid opening one tab per phone client and clicking "Join" in each tab.
-- He wants to control the sound output and map it to specific speakers in the sound room at the library, where he will conduct the final performance for his class.
-- Add a convenient spacebar shortcut to play and stop the audio.
-- Enable live editing of the score through a visual display rather than a JSON form.
-- Allow audio files to be fetched from any provider.
-- Improve the audio.
+Some of the feedback were that the app visually lags when loading new instances of phones within the desktop view. We think that this is partly due to the fact that he had many other applications running on his computer at the same time which used a lot of his computer's resources. We tested it on our own computers and found that we did not experience the same lag. 
+
+Furthermore, he wanted to be able to save the workspace so that the next time the app is opened, the workspace is restored to the last state.
+
+We also saw parsing errors when pasting the GitHub repository he plans to use into the application. We think it might be a path issue and informed him we would be looking into it. 
+
+For his final presentation, he will be playing all the pieces from a single repository that combines all of his student's work. This facilitates the process of fetching the audio files since we don't have to worry about getting it from external repositories.
+
+Finally, he invited us to the demo and first rehersal for his class on Tuesday. Unfortunatly, me and Victoia will not make it since it conflicts with another class. He will be testing the app with the external speakers from the library room he will be rehersing at to test if selecting the output per channel works. 
 
 ## Tasks & GitHub Issues
-Gabriel merged the three active pull requests that were waiting for his review in this repository. The merges included:
-- Audio effects
-- Editor for the JSON score
-- Score playback and removing unused features
+We added more issues on our forked repository of Gabriel's project. They included the issues mentioned above. 
 
-We added the pain points discussed during the meeting as issues in our forked repository and assigned several of them to team members. We also continued to contribute to Gabriel's repository. At the moment, we have three new pull requests waiting for his review:
-- Adding the Electron testing desktop app
-- Implementing spacebar playback
-- Implementing zoom in and out in the preview timeline
-
-We met up on a Friday to work on these issues together.
-
-## Electron App Executable
-The purpose of the Electron app is to allow testing the app without opening a browser and server. The app runs in a desktop environment and makes it possible to test the audio-reactive UI with multiple clients. This eliminates the need to open multiple browser tabs and click "Join" in each one.
-
-We were able to generate executables for Windows and macOS. I uploaded the macOS version to [Google Drive](https://drive.google.com/file/d/1BnCpM8tB0PngeRo3-Nl4-G2_1yD6MV5F/view?usp=sharing).
-
-We will show the app to Gabriel at our next meeting and gather his feedback. Once he approves it, we will upload it to his repository. However, we will wait to see whether he asks us to make changes beforehand.
+We were able to correct the workspace saving issue and the link parsing error. He has seen the PRs and will be reviewing them in the next few days. 
 
 ## Progress on our version of the app
-Leah and Sabrina presented their wireframes for the reactive UI to the team:
-
-![Leah's wireframe](img/leah-wireframe.png)
-
-![Sabrina's wireframe](img/sabrina-wireframe.png)
-
-After viewing the wireframes for the phone view of the audio-reactive UI, Sabrina implemented a first iteration of the UI in our app using p5.js. The team tested it together and was very excited by the result.
-
-## Next Steps
-We have three more active issues in the forked repository that we plan to address:
-- Fix small issues with sound and effect limits, ranges, and units.
-- Fetch or download audio files from a central repository.
-- Live-edit the score preview.
-
-We will also continue working on our project. We booked the Holodeck for the presentation day and would like to create an experience similar to the one shown in [Victoria's Pinterest mood board](https://ca.pinterest.com/twentyeighttimes/distributed-listening/?invite_code=1d66dc10fb374c6d849a1e9790a3ef7c&sender=664210782451450500).
+For our version of the app, Eamon and Leah discussed making our own musical peice to play during the performance. We are planning to set up the Holodeck on December 8th before the presentation day. 
