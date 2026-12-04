@@ -16,3 +16,4 @@ I will be documenting the process for creating the Distributed Listening Web App
 - Week 9 - [Progress](https://github.com/jessicach4n/CART470_Capstone/tree/entry-wk-9)
 - Week 10 - [Moving Forward](https://github.com/jessicach4n/CART470_Capstone/tree/entry-wk-10)
 - Week 11 - [Contributions to Gabriel's Project](https://github.com/jessicach4n/CART470_Capstone/tree/entry-wk-11)
+- Week 12 - [Final Presentation](https://github.com/jessicach4n/CART470_Capstone/tree/entry-wk-12)
