@@ -17,10 +17,7 @@ Leah made changes to the reactive UI Sabrina initially set up to make it more or
 <img src="./img/IMG_9387.PNG" alt="Phone view screenshot 1" width="45%">
 <img src="./img/IMG_9388.PNG" alt="Phone view screenshot 2" width="45%">
 
-<video controls muted preload="metadata" width="100%">
-  <source src="./video/demo.mp4" type="video/mp4">
-</video>
+[Watch the demo video](./video/demo.mp4)
 
 ## Holodeck setup and presentation
 We are setting up the Holodeck for Wednesday's presentation on Tuesday by installing mood lights and other decorative items that might make the ambiance more immersive for the sound and visual experience
-
