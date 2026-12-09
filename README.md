@@ -20,6 +20,6 @@ Leah made changes to the reactive UI Sabrina initially set up to make it more or
 [Watch the demo video](./video/demo.mp4)
 
 ## Holodeck setup and presentation
-We are setting up the Holodeck for Wednesday's presentation on Tuesday by installing mood lights and other decorative items that might make the ambiance more immersive for the sound and visual experience
+We set up the Holodeck for Wednesday's presentation all afternoon on Tuesday by installing mood lights and other decorative items to make the ambiance more immersive for the sound and visual experience. Eamon led the technical installation of the audio setup with some help from the CDA. We had issues running the driver needed for the MOTU Pro audio hardware on Eamon's computer, so we switched to using my MacBook, which luckily worked. With the way we set up the system, Eamon will host the server on his computer and through Cloudflare, my MacBook will serve the client interface (the Electron application) and output audio to the six speakers in the center of the room. We tested the audio levels, the phone's connectivity, and the reactive audio-visual mobile display, which we were able to migrate from our application to Gabriel's version. This way, participants can see the visuals we implemented on their devices.
 
 <img src="./img/IMG_9391.jpg" alt="Holodeck installation">
