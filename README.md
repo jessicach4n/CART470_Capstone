@@ -21,3 +21,5 @@ Leah made changes to the reactive UI Sabrina initially set up to make it more or
 
 ## Holodeck setup and presentation
 We are setting up the Holodeck for Wednesday's presentation on Tuesday by installing mood lights and other decorative items that might make the ambiance more immersive for the sound and visual experience
+
+<img src="./img/IMG_9391.jpg" alt="Holodeck installation">
