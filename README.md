@@ -4,6 +4,7 @@ I will be documenting the process for creating the Distributed Listening Web App
 
 ## Living Learning Contract
 [Read the contract here](./files/Living_learning_contract.pdf)
+[Read the updated contract here](./files/living-learning-v2.pdf)
 
 ## Journal Entries
 - Week 2 - [Brainstorming and Ideation](https://github.com/jessicach4n/CART470_Capstone/tree/entry-wk-2)
